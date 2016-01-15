@@ -60,6 +60,7 @@ Welcome to the 2015fallcpb wiki!
 <a href='http://2015fallhw.github.io/2015fallcpb/user/40423253/'>40423253</a>
 <a href='http://2015fallhw.github.io/2015fallcpb/user/40423254/'>40423254</a>
 
+期末考週缺席:
 
 40023215
 40223252
